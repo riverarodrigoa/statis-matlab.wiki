@@ -1,0 +1,1 @@
+### To know more about this [project](http://www.cnsee.org/Publication/PDF/BAMSI01.pdf) or see some [other projects](http://rodrigoriveram.com/proyectos/) in wich I work check out my [blog](http://rodrigoriveram.com/)
